@@ -4,6 +4,10 @@
   box-sizing: border-box;
 }
 
+@view-transition {
+  navigation: auto;
+}
+
 ::view-transition-group(*) {
   animation-duration: 500ms;
   animation-timing-function: linear(
