@@ -1,0 +1,11 @@
+{
+  "name": "route-view-transitions",
+  "private": true,
+  "scripts": {
+    "dev": "serve public",
+    "start": "serve public"
+  },
+  "devDependencies": {
+    "serve": "^14.2.4"
+  }
+}
